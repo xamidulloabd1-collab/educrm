@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html, body { height: 100%; }
+body { @apply bg-porcelain text-graphite; font-family: Inter, system-ui, sans-serif; }
+.dark body { @apply bg-[#14162B] text-white; }
+*:focus-visible { outline: 2px solid #5B5BD6; outline-offset: 2px; }
